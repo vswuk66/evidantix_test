@@ -1,0 +1,54 @@
+# Virtual env
+.venv/
+venv/
+ENV/
+env/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.dll
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Caches & tooling
+.cache/
+.huggingface/
+.hf_cache/
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+.ipynb_checkpoints/
+.python-version
+coverage.xml
+.coverage
+htmlcov/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Env files
+.env
+.env.*
+*.env
+
+# Logs
+*.log
+logs/
+
+# Streamlit
+.streamlit/
+
+# Project data/models (kept out of git)
+models/
+URL_list.csv
